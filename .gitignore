@@ -1,0 +1,4 @@
+*.exe
+*.o
+.vscode/
+Game work.md
